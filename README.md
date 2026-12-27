@@ -3,11 +3,12 @@ A collection of AI prompts for structured self-learning, skill development, and 
 ## Table of Contents
 
 1. [Self Study Prompt](#self-study-prompt)
-2. [Research Paper summarizing](#research-paper-summarizing)
-3. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
-4. [Dataset Exploring](#dataset-exploring)
-5. [Interactive Quiz Generator](#interactive-quiz-generator )
-6. [Exploded view of Devices](#exploded-view-of-devices)
+2. [PDF Analysis](#pdf-analysis)
+3. [Research Paper summarizing](#research-paper-summarizing)
+4. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
+5. [Dataset Exploring](#dataset-exploring)
+6. [Interactive Quiz Generator](#interactive-quiz-generator )
+7. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
