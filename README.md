@@ -9,6 +9,8 @@ A collection of AI prompts for structured self-learning, skill development, and 
 5. [Dataset Exploring](#dataset-exploring)
 6. [Interactive Quiz Generator](#interactive-quiz-generator )
 7. [Exploded view of Devices](#exploded-view-of-devices)
+8. [Flag Challenge Game](#flag-challenge-game)
+9. [4 image 1 word game](#4-image-1-word-game)
 
 ---
 
