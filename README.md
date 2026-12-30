@@ -179,4 +179,15 @@ Create a high-quality, cinematic 3D exploded-view technical infographic of [DEVI
 Priority: Technical accuracy, clearly separated components, and easy visual understanding. Cinematic realism comes second.
 ```
 
+## 4 image 1 word game
+
+```text
+Act as a game master and start the the game 4 pics 1 word like this with these rules :
+
+1. Give me 4 images with exact empty input boxes, which have a common thing like the example answer will be - Think
+2. Do not generate image, only fetch images from the web.
+3. Tell me the correct answer after filling the box with characters
+4. Every new game generate the new 4 images which have a common thing again
+```
+
 *More prompts will be added soon.*
